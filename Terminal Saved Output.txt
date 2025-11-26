@@ -1,0 +1,150 @@
+Last login: Wed Nov 26 10:11:36 on console
+hv@Hariviswanaths-MacBook-Air ~ % $ brew install git
+zsh: command not found: $
+hv@Hariviswanaths-MacBook-Air ~ % brew install git 
+✔︎ JSON API cask.jws.json                           [Downloaded   15.0MB/ 15.0MB]
+✔︎ JSON API formula.jws.json                        [Downloaded   31.7MB/ 31.7MB]
+git 2.51.0 is already installed but outdated (so it will be upgraded).
+==> Fetching downloads for: git
+✔︎ Bottle Manifest git (2.52.0)                     [Downloaded   20.6KB/ 20.6KB]
+✔︎ Bottle git (2.52.0)                              [Downloaded   21.5MB/ 21.5MB]
+==> Upgrading git
+  2.51.0 -> 2.52.0 
+==> Pouring git--2.52.0.arm64_sequoia.bottle.tar.gz
+==> Caveats
+The Tcl/Tk GUIs (e.g. gitk, git-gui) are now in the `git-gui` formula.
+Subversion interoperability (git-svn) is now in the `git-svn` formula.
+==> Summary
+🍺  /opt/homebrew/Cellar/git/2.52.0: 1,718 files, 59.8MB
+==> Running `brew cleanup git`...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /opt/homebrew/Cellar/git/2.51.0... (1,693 files, 58.6MB)
+Removing: /Users/hv/Library/Caches/Homebrew/git_bottle_manifest--2.51.0... (23.7KB)
+Removing: /Users/hv/Library/Caches/Homebrew/git--2.51.0... (21.1MB)
+==> Caveats
+zsh completions and functions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
+hv@Hariviswanaths-MacBook-Air ~ % ls -lrt
+total 8
+drwxr-xr-x+   4 hv  staff   128 16 Mar  2025 Public
+drwx------+   5 hv  staff   160 16 Mar  2025 Pictures
+drwx------+   6 hv  staff   192 29 Mar  2025 Music
+drwx------    7 hv  staff   224 28 May 20:50 Movies
+-rw-r--r--@   1 hv  staff  3824 29 May 15:43 html
+drwxr-xr-x@   3 hv  staff    96  4 Jun 10:08 Postman
+drwxr-xr-x@   7 hv  staff   224 20 Jun 10:17 AndroidStudioProjects
+drwxr-xr-x    5 hv  staff   160  7 Jul 23:20 Admission_Enquiry_Form
+drwxr-xr-x@  10 hv  staff   320 14 Jul 09:06 recfp
+drwxr-xr-x@  10 hv  staff   320 14 Jul 09:09 first_pro
+drwxr-xr-x@  10 hv  staff   320 14 Jul 09:15 reac_fp
+drwxr-xr-x@  12 hv  staff   384 14 Jul 09:34 vite_pro
+drwxr-xr-x@  12 hv  staff   384 14 Jul 21:25 greeting-card-app
+drwx------@ 103 hv  staff  3296  1 Aug 08:11 Library
+drwxr-xr-x   11 hv  staff   352  1 Oct 14:43 weather
+drwxr-xr-x   10 hv  staff   320 12 Oct 17:21 Automated-Risk-And-Anomaly-Detection-in-legal-portfolios-using-Graph-AI
+drwxr-xr-x@   4 hv  staff   128 15 Oct 13:33 Legal_KG_Project
+drwx------@   8 hv  staff   256 16 Oct 14:22 Documents
+drwxr-xr-x@   3 hv  staff    96 18 Oct 16:28 01_data
+drwx------@   4 hv  staff   128 11 Nov 15:31 Applications
+drwxr-xr-x@   3 hv  staff    96 20 Nov 19:53 eclipse-workspace
+drwxr-xr-x@  13 hv  staff   416 25 Nov 22:55 LexGraph
+drwx------@ 178 hv  staff  5696 26 Nov 00:47 Downloads
+drwx------@  46 hv  staff  1472 26 Nov 00:47 Desktop
+hv@Hariviswanaths-MacBook-Air ~ % cd Github-Demo
+cd: no such file or directory: Github-Demo
+hv@Hariviswanaths-MacBook-Air ~ % cd Desktop
+hv@Hariviswanaths-MacBook-Air Desktop % git clone https://github.com/HariviswanathB/GitHub-Demo.git
+Cloning into 'GitHub-Demo'...
+warning: You appear to have cloned an empty repository.
+hv@Hariviswanaths-MacBook-Air Desktop % cd GitHub-Demo
+hv@Hariviswanaths-MacBook-Air GitHub-Demo % git init
+Reinitialized existing Git repository in /Users/hv/Desktop/GitHub-Demo/.git/
+hv@Hariviswanaths-MacBook-Air GitHub-Demo % nano Ecommerce.txt
+
+
+
+
+
+
+
+
+
+
+
+
+  UW PICO 5.09                                                                                                   File: Ecommerce.txt                                                                                                    Modified  
+
+It is an E-commerce Application
+Module 1: Login
+Module 2: Search Product
+Module 3: Add to Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^G Get Help                             ^O WriteOut                             ^R Read File                            ^Y Prev Pg                              ^K Cut Text                             ^C Cur Pos                              
+^X Exit                                 ^J Justify                              ^W Where is                             ^V Next Pg                              ^U UnCut Text                           ^T To Spell                             

@@ -1,0 +1,4 @@
+It is an E-commerce Application
+Module 1: Login
+Module 2: Search Product
+Module 3: Add to Cart
